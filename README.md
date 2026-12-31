@@ -1,9 +1,9 @@
-`CEDT` &nbsp; · &nbsp; Chulalongkorn University
-
 # Hi, I’m Beam 👋
 
 **Aueaoangkun Aongkham**  
 Computer Engineering & Digital Technology student
+
+`CEDT` &nbsp; · &nbsp; Chulalongkorn University
 
 I’m interested in **Data Engineering** and **AI**.  
 I’m curious about how the quality of training data affects a model’s predictions.
