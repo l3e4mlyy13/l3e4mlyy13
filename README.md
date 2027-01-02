@@ -1,5 +1,4 @@
-# Hi, I’m Beam 👋
-
+# Hi, I’m Beam⚡
 **Aueaoangkun Aongkham**  
 Computer Engineering & Digital Technology student
 
